@@ -88,11 +88,11 @@
   правок не требуют.
 */
 [data-theme="dark"] {
-  --color-bg: var(--color-surface-inverse);
+  --color-bg: #0a0a0a;
   --color-text-primary: var(--color-text-primary-inverse);
   --color-text-secondary: var(--color-text-secondary-inverse);
   --color-link: var(--color-link-inverse);
-  --color-bg-dot: var(--grey-900);
+  --color-bg-dot: #1d1c1c;
   --color-text-tertiary: var(--grey-750); /* onBG_2 Dark — Primitive colors/Grey/750 */
   /* карточки-поверхности (TokenFlowDiagram): в светлой теме --grey-e8/--bg-light почти
      сливаются с --color-bg (#e6e6e6), в тёмной — буквально совпадали бы с инвертированным

@@ -238,7 +238,7 @@ export const projects: Record<"ru" | "en", Project[]> = {
         width: 1664,
         height: 1248,
       },
-      externalUrl: "https://buildin.ai/share/0dab20ef-157d-45c2-a0ef-57b8941776bd?code=0EDHCX",
+      externalUrl: "https://buildin.ai/share/fbdf1654-2073-4496-8b5b-971b7ea48639?code=0EDHCX",
     },
     {
       slug: "trassir-mobile-payments",
