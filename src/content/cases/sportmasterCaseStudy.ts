@@ -30,7 +30,7 @@ export const sportmasterCaseStudy: Record<"ru" | "en", CaseStudyData> = {
     blocks: [
       {
         type: "image",
-        src: "/images/sportmaster-build-banners/screen-start.webp",
+        src: "/images/sportmaster-build-banners/screen-start-1.webp",
         alt: "Sportmaster — конструктор баннеров",
         width: 1024,
         height: 512,
@@ -606,7 +606,7 @@ export const sportmasterCaseStudy: Record<"ru" | "en", CaseStudyData> = {
     blocks: [
       {
         type: "image",
-        src: "/images/sportmaster-build-banners/screen-start.webp",
+        src: "/images/sportmaster-build-banners/screen-start-1.webp",
         alt: "Sportmaster — banner builder",
         width: 1024,
         height: 512,
