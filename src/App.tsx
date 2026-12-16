@@ -8,6 +8,7 @@ import UIConcept from "./sections/UIConcept";
 import CaseRoute from "./pages/CaseRoute";
 import CaseStudyPage from "./pages/CaseStudyPage";
 import NotFoundPage from "./pages/NotFoundPage";
+import PrototypeApp from "./prototype/plati-chastyami/PrototypeApp";
 import { demoCompetitiveTable } from "./content/cases/demoCompetitiveTable";
 import { useLenis, scrollToInstant } from "./hooks/useLenis";
 import { LocaleProvider } from "./hooks/useLocale";
@@ -90,6 +91,7 @@ function App() {
     <LocaleProvider>
       <Cursor />
       <Routes>
+        <Route path="/prototype/plati-chastyami/*" element={<PrototypeApp />} />
         <Route path="/en/*" element={<LocaleRoutes />} />
         <Route path="/*" element={<LocaleRoutes />} />
       </Routes>
